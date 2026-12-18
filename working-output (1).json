@@ -1,0 +1,66 @@
+{
+  "cost_formula": "estimated_cost = storage_gb * unit_cost (fictional cost units)",
+  "warning_threshold_ratio": 0.8,
+  "budget_limits": {
+    "local": 2000,
+    "preview": 3500,
+    "total": 5000
+  },
+  "totals": {
+    "total_records": 24,
+    "total_requests": 111757,
+    "total_storage_gb": 164,
+    "total_estimated_cost": 4409,
+    "budget_limit": 5000,
+    "warning_threshold_80pct": 4000,
+    "pct_of_budget": 88.2,
+    "budget_status": "WARNING"
+  },
+  "by_environment": {
+    "local": {
+      "record_count": 11,
+      "requests": 51163,
+      "storage_gb": 62,
+      "estimated_cost": 1468,
+      "budget_limit": 2000,
+      "warning_threshold_80pct": 1600,
+      "pct_of_budget": 73.4,
+      "budget_status": "OK"
+    },
+    "preview": {
+      "record_count": 13,
+      "requests": 60594,
+      "storage_gb": 102,
+      "estimated_cost": 2941,
+      "budget_limit": 3500,
+      "warning_threshold_80pct": 2800,
+      "pct_of_budget": 84.0,
+      "budget_status": "WARNING"
+    }
+  },
+  "by_component": {
+    "compute": {
+      "record_count": 7,
+      "requests": 33206,
+      "storage_gb": 39,
+      "estimated_cost": 973
+    },
+    "network": {
+      "record_count": 7,
+      "requests": 29699,
+      "storage_gb": 54,
+      "estimated_cost": 1448
+    },
+    "storage": {
+      "record_count": 10,
+      "requests": 48852,
+      "storage_gb": 71,
+      "estimated_cost": 1988
+    }
+  },
+  "validation_summary": {
+    "T01": "PASS",
+    "T02": "PASS",
+    "T03": "PASS"
+  }
+}
